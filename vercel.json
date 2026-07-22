@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api-binance/(.*)",
+      "destination": "https://api.binance.com/$1"
+    },
+    {
+      "source": "/api-coinswitch/(.*)",
+      "destination": "https://api.coinswitch.co/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
